@@ -1,0 +1,6 @@
+{"key": "pay-2026-001", "intent": "pay", "target": "vendor-x", "amount": 10.0, "state": "planned", "attempts": 0, "receipt": null, "updated_at": "2026-12-26T10:00:00+08:00"}
+{"key": "pay-2026-001", "intent": "pay", "target": "vendor-x", "amount": 10.0, "state": "unknown", "attempts": 1, "receipt": null, "updated_at": "2026-12-26T10:00:30+08:00"}
+{"key": "pay-2026-001", "intent": "pay", "target": "vendor-x", "amount": 10.0, "state": "succeeded", "attempts": 1, "verified": true, "receipt": "order-8841", "updated_at": "2026-12-26T10:02:00+08:00"}
+{"key": "mail-2026-007", "intent": "send_email", "target": "team@example.com", "summary": "weekly report", "state": "succeeded", "attempts": 1, "receipt": "msg-123", "updated_at": "2026-12-26T10:05:00+08:00"}
+{"key": "mail-2026-007", "intent": "send_email", "target": "team@example.com", "summary": "weekly report", "state": "succeeded", "attempts": 2, "receipt": "msg-124", "updated_at": "2026-12-26T10:06:00+08:00"}
+{"intent": "submit", "target": "contest-a", "summary": "entry v1", "state": "unknown", "attempts": 1, "receipt": null, "updated_at": "2026-12-26T10:10:00+08:00"}
