@@ -1,0 +1,4 @@
+{"step": 1, "tool": "search", "args": {"q": "x"}, "result_chars": 9000, "tokens": 5000}
+{"step": 2, "tool": "search", "args": {"q": "x"}, "result_chars": 9000, "tokens": 5000}
+{"step": 3, "tool": "search", "args": {"q": "x"}, "result_chars": 9000, "tokens": 5000}
+{"step": 4, "tool": "search", "args": {"q": "x"}, "result_chars": 9000, "tokens": 5000}
