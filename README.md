@@ -19,6 +19,12 @@
 | 2026-12-27 | [agent-cost-audit](skills/agent-cost-audit/README.md) | 付费：Agent 成本审计，按任务拆 token、查三大浪费、量化优化顺序（介绍页，完整包在 Agensi） | Paid: agent cost audit — per-task token breakdown, three big wastes, quantified fix order (intro page; full pack on Agensi) |
 | 2026-12-27 | [spec-grill-cn](skills/spec-grill-cn/README.md) | 付费：中文需求拷问，动手前逐分支追问、一次一问带推荐答案、问清出规格（介绍页，完整包在 Agensi） | Paid: Chinese spec grilling — interrogate requirements branch by branch before building, one question at a time with a recommended answer (intro page; full pack on Agensi) |
 
+| 2026-12-28 | [meeting-to-actions-cn](skills/meeting-to-actions-cn/SKILL.md) | 会议纪要转待办：决议/待办/待确认三栏，每条待办有负责人、截止与原文锚点，缺了标待确认不编造，附离线检查脚本 | Meeting to actions: decisions/actions/open questions, every action has owner, due date and source quote, gaps flagged never invented, offline checker included |
+| 2026-12-28 | [spreadsheet-sanity-check](skills/spreadsheet-sanity-check/SKILL.md) | 表格数据体检：分析前查重复行、空值、合计、日期格式混杂与数字存成文本，算数交给脚本复算，附离线检查脚本 | Spreadsheet sanity check: duplicates, blanks, totals, mixed date formats and text-numbers checked before analysis, arithmetic recomputed by script, offline checker included |
+| 2026-12-28 | [contract-clause-risk-cn](skills/contract-clause-risk-cn/README.md) | 付费：合同条款风险梳理，五类必查逐条带锚点分级、数字抽表、缺失条款与待律师清单（介绍页，完整包在 Agensi） | Paid: contract clause risk review — five clause families with anchors and risk levels, verbatim numbers table, missing clauses and lawyer questions (intro page; full pack on Agensi) |
+| 2026-12-28 | [customer-reply-triage-cn](skills/customer-reply-triage-cn/README.md) | 付费：客服回复分诊，先分类标情绪、红线承诺不乱许、威胁类升级人工带交接摘要（介绍页，完整包在 Agensi） | Paid: customer reply triage — classify and grade emotion first, red-line promises blocked, threats escalate with handoff summary (intro page; full pack on Agensi) |
+| 2026-12-28 | [ui-anti-slop-audit](skills/ui-anti-slop-audit/README.md) | 付费：UI去模板味审查，紫蓝渐变/等宽卡片/空泛文案/无层级按影响排序给改法（介绍页，完整包在 Agensi） | Paid: UI anti-slop audit — gradients, identical cards, vague copy and flat hierarchy ranked by impact with concrete fixes (intro page; full pack on Agensi) |
+
 ## License
 
 MIT
