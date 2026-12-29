@@ -25,6 +25,12 @@
 | 2026-12-28 | [customer-reply-triage-cn](skills/customer-reply-triage-cn/README.md) | 付费：客服回复分诊，先分类标情绪、红线承诺不乱许、威胁类升级人工带交接摘要（介绍页，完整包在 Agensi） | Paid: customer reply triage — classify and grade emotion first, red-line promises blocked, threats escalate with handoff summary (intro page; full pack on Agensi) |
 | 2026-12-28 | [ui-anti-slop-audit](skills/ui-anti-slop-audit/README.md) | 付费：UI去模板味审查，紫蓝渐变/等宽卡片/空泛文案/无层级按影响排序给改法（介绍页，完整包在 Agensi） | Paid: UI anti-slop audit — gradients, identical cards, vague copy and flat hierarchy ranked by impact with concrete fixes (intro page; full pack on Agensi) |
 
+| 2026-12-29 | [handoff-brief-cn](skills/handoff-brief-cn/SKILL.md) | 交接简报：目标/已完成（附证据）/进行中/卡点/下一步五栏，中间状态不许说成已完成，附离线检查脚本 | Handoff brief: goal, done with evidence, in progress, blockers and next step; intermediate states never dressed up as done, offline checker included |
+| 2026-12-29 | [weekly-report-cn](skills/weekly-report-cn/SKILL.md) | 周报去水：成果/数据/风险/下周四栏，每项成果带数字或交付物锚点，没数据不编造，附离线检查脚本 | Weekly report de-fluff: outcomes, numbers, risks and next week, every outcome anchored to a number or deliverable, offline checker included |
+| 2026-12-29 | [resume-bullet-polish-cn](skills/resume-bullet-polish-cn/README.md) | 付费：简历经历改写，动作-方法-结果、数字不编造、JD关键词对照与追问预警（介绍页，完整包在 Agensi） | Paid: resume bullet polish — action-method-result, numbers never invented, JD keyword mapping and interview warnings (intro page; full pack on Agensi) |
+| 2026-12-29 | [xiaohongshu-note-audit-cn](skills/xiaohongshu-note-audit-cn/README.md) | 付费：小红书笔记体检，标题/封面字/结构/收藏价值逐项查，合规风险提示不承诺流量（介绍页，完整包在 Agensi） | Paid: Xiaohongshu note audit — title, cover text, structure and save-worthiness, rule risks flagged, no traffic promises (intro page; full pack on Agensi) |
+| 2026-12-29 | [sql-query-review-cn](skills/sql-query-review-cn/README.md) | 付费：SQL查询审查，全表扫描/JOIN膨胀/NULL陷阱/时区/无WHERE写操作逐项查，附改写与验证查询（介绍页，完整包在 Agensi） | Paid: SQL query review — full scans, join blow-ups, NULL traps, timezone and unguarded writes, with rewrites and verification queries (intro page; full pack on Agensi) |
+
 ## License
 
 MIT
