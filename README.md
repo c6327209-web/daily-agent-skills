@@ -31,6 +31,12 @@
 | 2026-12-29 | [xiaohongshu-note-audit-cn](skills/xiaohongshu-note-audit-cn/README.md) | 付费：小红书笔记体检，标题/封面字/结构/收藏价值逐项查，合规风险提示不承诺流量（介绍页，完整包在 Agensi） | Paid: Xiaohongshu note audit — title, cover text, structure and save-worthiness, rule risks flagged, no traffic promises (intro page; full pack on Agensi) |
 | 2026-12-29 | [sql-query-review-cn](skills/sql-query-review-cn/README.md) | 付费：SQL查询审查，全表扫描/JOIN膨胀/NULL陷阱/时区/无WHERE写操作逐项查，附改写与验证查询（介绍页，完整包在 Agensi） | Paid: SQL query review — full scans, join blow-ups, NULL traps, timezone and unguarded writes, with rewrites and verification queries (intro page; full pack on Agensi) |
 
+| 2026-12-30 | [bug-report-writer-cn](skills/bug-report-writer-cn/SKILL.md) | 故障报告：环境版本、复现步骤、期望与实际、频率、脱敏证据与影响范围，缺项标待补不编造，附离线检查脚本 | Bug report writer: environment, reproduction steps, expected vs actual, frequency, redacted evidence and impact, gaps flagged never invented, offline checker included |
+| 2026-12-30 | [data-chart-brief-cn](skills/data-chart-brief-cn/SKILL.md) | 图表解读简报：先核指标口径、时间窗、样本与分母，再列图上事实与异常点，相关不写成因果，附离线检查脚本 | Data chart brief: definitions, time window, sample and denominator first, then chart facts and anomalies, correlation never dressed as causation, offline checker included |
+| 2026-12-30 | [interview-answer-drill-cn](skills/interview-answer-drill-cn/README.md) | 付费：面试答题演练，情境-任务-行动-结果结构、追问预演、经历不编造（介绍页，完整包在 Agensi） | Paid: interview answer drill — situation-task-action-result, follow-up rehearsal, experience never invented (intro page; full pack on Agensi) |
+| 2026-12-30 | [ad-copy-compliance-cn](skills/ad-copy-compliance-cn/README.md) | 付费：广告文案合规自查，绝对化/功效承诺/价格误导/资质出处逐项查，只给合规改法（介绍页，完整包在 Agensi） | Paid: ad copy compliance check — absolute claims, efficacy promises, pricing and credentials, compliant rewrites only (intro page; full pack on Agensi) |
+| 2026-12-30 | [api-design-review-cn](skills/api-design-review-cn/README.md) | 付费：API设计审查，命名/分页上限/错误契约/幂等/版本兼容逐项查（介绍页，完整包在 Agensi） | Paid: API design review — naming, pagination caps, error contract, idempotency and versioning (intro page; full pack on Agensi) |
+
 ## License
 
 MIT
