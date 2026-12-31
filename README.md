@@ -37,6 +37,12 @@
 | 2026-12-30 | [ad-copy-compliance-cn](skills/ad-copy-compliance-cn/README.md) | 付费：广告文案合规自查，绝对化/功效承诺/价格误导/资质出处逐项查，只给合规改法（介绍页，完整包在 Agensi） | Paid: ad copy compliance check — absolute claims, efficacy promises, pricing and credentials, compliant rewrites only (intro page; full pack on Agensi) |
 | 2026-12-30 | [api-design-review-cn](skills/api-design-review-cn/README.md) | 付费：API设计审查，命名/分页上限/错误契约/幂等/版本兼容逐项查（介绍页，完整包在 Agensi） | Paid: API design review — naming, pagination caps, error contract, idempotency and versioning (intro page; full pack on Agensi) |
 
+| 2026-12-31 | [test-case-writer-cn](skills/test-case-writer-cn/SKILL.md) | 测试用例编写：正常/边界/异常三类覆盖，前置、编号步骤与具体预期，规则没写标待确认不编造，附离线检查脚本 | Test case writer: happy/boundary/error coverage, preconditions, numbered steps and concrete expected results, unstated rules flagged never invented, offline checker included |
+| 2026-12-31 | [release-notes-cn](skills/release-notes-cn/SKILL.md) | 版本更新说明：新功能/改进/修复/已知问题四栏，只写已上线，破坏性变更标红写迁移，附离线检查脚本 | Release notes writer: features, improvements, fixes and known issues, shipped work only, breaking changes flagged with migration steps, offline checker included |
+| 2026-12-31 | [code-review-cn](skills/code-review-cn/README.md) | 付费：代码审查清单，正确性/安全/并发/性能/可维护性五类，分级带锚点与最小改法（介绍页，完整包在 Agensi） | Paid: code review checklist — correctness, security, concurrency, performance and maintainability, graded findings with anchors and minimal fixes (intro page; full pack on Agensi) |
+| 2026-12-31 | [sales-followup-cn](skills/sales-followup-cn/README.md) | 付费：销售跟进话术，按阶段生成跟进消息，事实只用已确认信息，拒绝虚假紧迫与乱承诺（介绍页，完整包在 Agensi） | Paid: sales follow-up lines — stage-aware messages on confirmed facts only, no fake urgency or invented promises (intro page; full pack on Agensi) |
+| 2026-12-31 | [expense-check-cn](skills/expense-check-cn/README.md) | 付费：报销单据核对，抬头税号/金额大小写/日期事由/附件逐项核，算数复算，疑点只标不替财务决定（介绍页，完整包在 Agensi） | Paid: expense claim check — title and tax ID, amounts, dates and attachments, recomputed totals, doubts flagged never approved for finance (intro page; full pack on Agensi) |
+
 ## License
 
 MIT
