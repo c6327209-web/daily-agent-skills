@@ -43,6 +43,12 @@
 | 2026-12-31 | [sales-followup-cn](skills/sales-followup-cn/README.md) | 付费：销售跟进话术，按阶段生成跟进消息，事实只用已确认信息，拒绝虚假紧迫与乱承诺（介绍页，完整包在 Agensi） | Paid: sales follow-up lines — stage-aware messages on confirmed facts only, no fake urgency or invented promises (intro page; full pack on Agensi) |
 | 2026-12-31 | [expense-check-cn](skills/expense-check-cn/README.md) | 付费：报销单据核对，抬头税号/金额大小写/日期事由/附件逐项核，算数复算，疑点只标不替财务决定（介绍页，完整包在 Agensi） | Paid: expense claim check — title and tax ID, amounts, dates and attachments, recomputed totals, doubts flagged never approved for finance (intro page; full pack on Agensi) |
 
+| 2027-01-01 | [error-log-triage-cn](skills/error-log-triage-cn/SKILL.md) | 日志排障速诊：定位首个异常、时间线、影响范围，止血与根因假设分开，敏感信息脱敏不编造根因，附离线检查脚本 | Error log triage: first exception, timeline and impact scope, stop-the-bleeding kept separate from root-cause hypotheses, secrets redacted, offline checker included |
+| 2027-01-01 | [git-commit-message-cn](skills/git-commit-message-cn/SKILL.md) | 提交信息编写：按 diff 写 type(scope): 摘要加为什么/影响/验证，不夸大、一个提交一件事、破坏性变更标注，附离线检查脚本 | Git commit message writer: type(scope): summary plus why, impact and verification from the diff, no exaggeration, breaking changes flagged, offline checker included |
+| 2027-01-01 | [prd-review-cn](skills/prd-review-cn/README.md) | 付费：PRD需求评审，目标/用户/流程/异常/埋点/验收逐项查，缺失标待确认，不替产品拍板（介绍页，完整包在 Agensi） | Paid: PRD review — goals, users, flows, exceptions, tracking and acceptance checked item by item, gaps flagged, never decides for the product owner (intro page; full pack on Agensi) |
+| 2027-01-01 | [short-video-script-cn](skills/short-video-script-cn/README.md) | 付费：短视频脚本，前3秒钩子、逐幕画面/口播/字幕与时长估算，合规版权提醒，不承诺播放量（介绍页，完整包在 Agensi） | Paid: short video script — first-3-seconds hook, scene visuals, voiceover, captions and duration estimate, compliance and copyright notes, no view promises (intro page; full pack on Agensi) |
+| 2027-01-01 | [quote-check-cn](skills/quote-check-cn/README.md) | 付费：报价单核对，单价×数量复算、含税口径、有效期与付款交付条款，漏项不一致标疑点（介绍页，完整包在 Agensi） | Paid: quote check — unit price times quantity recomputed, tax basis, validity, payment and delivery terms, missing items flagged (intro page; full pack on Agensi) |
+
 ## License
 
 MIT
