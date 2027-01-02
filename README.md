@@ -49,6 +49,12 @@
 | 2027-01-01 | [short-video-script-cn](skills/short-video-script-cn/README.md) | 付费：短视频脚本，前3秒钩子、逐幕画面/口播/字幕与时长估算，合规版权提醒，不承诺播放量（介绍页，完整包在 Agensi） | Paid: short video script — first-3-seconds hook, scene visuals, voiceover, captions and duration estimate, compliance and copyright notes, no view promises (intro page; full pack on Agensi) |
 | 2027-01-01 | [quote-check-cn](skills/quote-check-cn/README.md) | 付费：报价单核对，单价×数量复算、含税口径、有效期与付款交付条款，漏项不一致标疑点（介绍页，完整包在 Agensi） | Paid: quote check — unit price times quantity recomputed, tax basis, validity, payment and delivery terms, missing items flagged (intro page; full pack on Agensi) |
 
+| 2027-01-02 | [regex-explain-cn](skills/regex-explain-cn/SKILL.md) | 正则解释与用例：逐段翻成人话，锚点/分组/量词/转义陷阱逐项标，应匹配与不应匹配用例双向给，附离线检查脚本 | Regex explain: segment-by-segment translation, anchors/groups/quantifiers/escaping traps, should-match and should-not-match cases, offline checker included |
+| 2027-01-02 | [cron-schedule-check-cn](skills/cron-schedule-check-cn/SKILL.md) | Cron 表达式核对：逐字段翻译核范围，推演接下来触发时间并标注时区，日周语义/31号/夏令时等坑单列，附离线检查脚本 | Cron schedule check: field-by-field translation and range check, next run times projected with timezone, classic traps flagged, offline checker included |
+| 2027-01-02 | [tender-bid-check-cn](skills/tender-bid-check-cn/README.md) | 付费：招投标文件核对，资格/废标/评分/时间节点/保证金与格式逐项摘出对照，矛盾标澄清，不承诺中标（介绍页，完整包在 Agensi） | Paid: tender bid document check — eligibility, disqualification, scoring, deadlines, bond and format cross-checked, contradictions flagged, no win promises (intro page; full pack on Agensi) |
+| 2027-01-02 | [patent-disclosure-cn](skills/patent-disclosure-cn/README.md) | 付费：专利交底书整理，问题/现有缺陷/方案/效果/实施例逐项成文，数据不编造、不下新颖性结论（介绍页，完整包在 Agensi） | Paid: patent disclosure drafting — problem, prior-art shortcomings, solution, effects and embodiments organized, data and novelty never invented (intro page; full pack on Agensi) |
+| 2027-01-02 | [ecommerce-listing-audit-cn](skills/ecommerce-listing-audit-cn/README.md) | 付费：电商商品页体检，标题/主图/卖点参数一致性/价格口径/售后承诺逐项查，违规夸大标改法，不承诺销量（介绍页，完整包在 Agensi） | Paid: ecommerce listing audit — title, main image, selling points vs specs, price wording and after-sales promises, risky claims flagged with fixes, no sales promises (intro page; full pack on Agensi) |
+
 ## License
 
 MIT
